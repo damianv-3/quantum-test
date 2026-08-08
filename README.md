@@ -40,8 +40,11 @@ Results
 The same Bell state circuit — H on qubit 0, then CNOT — was run three ways:
 
 Method	00	01	10	11
+
 My own simulator (10,000 shots)	4918	0	0	5082
+
 Qiskit local simulator (1,000 shots)	505	0	0	495
+
 Real IBM hardware — ibm_fez (1,000 shots)	482	22	35	461
 
-Both simulators agree closely and never produce 01 or 10 — exactly what the math predicts for a perfectly entangled state. The real hardware run shows the same entanglement pattern dominating (~94% of shots), but with 01/10 appearing due to real gate error, decoherence, and readout noise — a direct, visible demonstration of the difference between an ideal quantum state and current physical quantum hardware.
+Both simulators agree closely and never produce 01 or 10, theoretically what the math predicts for a perfectly entangled state. The real hardware run shows the same entanglement pattern dominating (~94% of shots), but with 01/10 appearing due to real gate error and decoherence.
